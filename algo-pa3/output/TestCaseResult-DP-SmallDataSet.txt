@@ -1,0 +1,43 @@
+-------------------------------------------------
+Comparing S1 and S2
+[Dynamic Programming Approach]
+LCS: MRGGAILRPAARGARDLNPRRDISSWLAWFPRTPARSVVALKTPIKVELVAGKTYRWCVCGRSKKQPFCDGSHFFQRTGLSPLKFKAQETRMVALCTCKATQRPPYCDGTHRSERVQKAEVGSPL
+Length: 125
+Time Taken: 4.6198 ms
+Comparisons: 16258
+-------------------------------------------------
+Comparing S1 and S3
+[Dynamic Programming Approach]
+LCS: MGGARPAARLRRDSSWLWFPTPASVVALKPIKVELVAGKTYRWCVCGRSKKQPFCDGSHFFQRTGLSPLKFKAQETRVALCTCKATQPPYCDGTHRSERVQKAEGSPL
+Length: 108
+Time Taken: 1.8296 ms
+Comparisons: 15891
+-------------------------------------------------
+Comparing S1 and S4
+[Dynamic Programming Approach]
+LCS: MGRPDLPRRISSWLAWFPPAVVAKTPIELVAGKTYRWCVCGRSKQCSFRTLPFKELCTARPPGTHSQGSPL
+Length: 71
+Time Taken: 2.356 ms
+Comparisons: 20280
+-------------------------------------------------
+Comparing S2 and S3
+[Dynamic Programming Approach]
+LCS: MGVGARPAARLRRDSSWLRWFPTPASVVALKPIKVELVAGKTYRWCVCGRSKKQPFCDGSHFFQRTGLSPLKFKAQETRVALCTCKATQPPYCDGTHRSERVQKAEGSPL
+Length: 110
+Time Taken: 3.0527 ms
+Comparisons: 15889
+-------------------------------------------------
+Comparing S2 and S4
+[Dynamic Programming Approach]
+LCS: MGRPDLPRRISSWLARWFPPAVVAKTPIELVAGKTYRWCVCGRSKQCSFRTLPFKELCTARPPGTHSQGSPL
+Length: 72
+Time Taken: 5.7982 ms
+Comparisons: 20279
+-------------------------------------------------
+Comparing S3 and S4
+[Dynamic Programming Approach]
+LCS: MGRPRLSQRRSSWLRWFPKPAKVVAKPIELVAGKTYRWCVCGRSKQCSFRTLPFKELCTAPPGTHSLGSPL
+Length: 71
+Time Taken: 4.7448 ms
+Comparisons: 19803
+-------------------------------------------------

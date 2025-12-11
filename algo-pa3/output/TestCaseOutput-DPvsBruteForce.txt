@@ -1,0 +1,433 @@
+-------------------------------------------------
+Comparing S1 and S2
+[Dynamic Programming Approach]
+LCS: GGTCGA
+Length: 6
+Time Taken: 0.4634 ms
+Comparisons: 134
+[Brute Force Approach]
+LCS: CGTCGA
+Length: 6
+Time Taken: 31.4849 ms
+Comparisons: 21498
+-------------------------------------------------
+Comparing S1 and S3
+[Dynamic Programming Approach]
+LCS: ATGCT
+Length: 5
+Time Taken: 0.056 ms
+Comparisons: 138
+[Brute Force Approach]
+LCS: AGCAT
+Length: 5
+Time Taken: 5.9578 ms
+Comparisons: 21801
+-------------------------------------------------
+Comparing S1 and S4
+[Dynamic Programming Approach]
+LCS: CTGCT
+Length: 5
+Time Taken: 0.0528 ms
+Comparisons: 124
+[Brute Force Approach]
+LCS: CTGCT
+Length: 5
+Time Taken: 2.1262 ms
+Comparisons: 19810
+-------------------------------------------------
+Comparing S1 and S5
+[Dynamic Programming Approach]
+LCS: AAT
+Length: 3
+Time Taken: 0.0337 ms
+Comparisons: 128
+[Brute Force Approach]
+LCS: ATT
+Length: 3
+Time Taken: 1.3354 ms
+Comparisons: 20414
+-------------------------------------------------
+Comparing S1 and S6
+[Dynamic Programming Approach]
+LCS: TT
+Length: 2
+Time Taken: 0.0263 ms
+Comparisons: 124
+[Brute Force Approach]
+LCS: TT
+Length: 2
+Time Taken: 1.6304 ms
+Comparisons: 20444
+-------------------------------------------------
+Comparing S1 and S7
+[Dynamic Programming Approach]
+LCS: GC
+Length: 2
+Time Taken: 0.0247 ms
+Comparisons: 26
+[Brute Force Approach]
+LCS: GC
+Length: 2
+Time Taken: 6.643 ms
+Comparisons: 4091
+-------------------------------------------------
+Comparing S1 and S8
+[Dynamic Programming Approach]
+LCS: ATGC
+Length: 4
+Time Taken: 0.033 ms
+Comparisons: 67
+[Brute Force Approach]
+LCS: AGCC
+Length: 4
+Time Taken: 2.3397 ms
+Comparisons: 10171
+-------------------------------------------------
+Comparing S1 and S9
+[Dynamic Programming Approach]
+LCS: CGTA
+Length: 4
+Time Taken: 0.0629 ms
+Comparisons: 53
+[Brute Force Approach]
+LCS: CGTA
+Length: 4
+Time Taken: 0.9158 ms
+Comparisons: 8132
+-------------------------------------------------
+Comparing S2 and S3
+[Dynamic Programming Approach]
+LCS: TGTTGG
+Length: 6
+Time Taken: 0.0536 ms
+Comparisons: 136
+[Brute Force Approach]
+LCS: GTTTGG
+Length: 6
+Time Taken: 1.0811 ms
+Comparisons: 21712
+-------------------------------------------------
+Comparing S2 and S4
+[Dynamic Programming Approach]
+LCS: CTTGAA
+Length: 6
+Time Taken: 0.0278 ms
+Comparisons: 123
+[Brute Force Approach]
+LCS: GCTTAA
+Length: 6
+Time Taken: 0.8133 ms
+Comparisons: 19666
+-------------------------------------------------
+Comparing S2 and S5
+[Dynamic Programming Approach]
+LCS: TTT
+Length: 3
+Time Taken: 0.027 ms
+Comparisons: 127
+[Brute Force Approach]
+LCS: TTT
+Length: 3
+Time Taken: 0.2967 ms
+Comparisons: 20421
+-------------------------------------------------
+Comparing S2 and S6
+[Dynamic Programming Approach]
+LCS: TTT
+Length: 3
+Time Taken: 0.0258 ms
+Comparisons: 127
+[Brute Force Approach]
+LCS: TTT
+Length: 3
+Time Taken: 0.3586 ms
+Comparisons: 20412
+-------------------------------------------------
+Comparing S2 and S7
+[Dynamic Programming Approach]
+LCS: GC
+Length: 2
+Time Taken: 0.0251 ms
+Comparisons: 30
+[Brute Force Approach]
+LCS: GC
+Length: 2
+Time Taken: 1.0123 ms
+Comparisons: 4090
+-------------------------------------------------
+Comparing S2 and S8
+[Dynamic Programming Approach]
+LCS: TGC
+Length: 3
+Time Taken: 0.0236 ms
+Comparisons: 67
+[Brute Force Approach]
+LCS: GCC
+Length: 3
+Time Taken: 0.8479 ms
+Comparisons: 10186
+-------------------------------------------------
+Comparing S2 and S9
+[Dynamic Programming Approach]
+LCS: CGTA
+Length: 4
+Time Taken: 0.0209 ms
+Comparisons: 53
+[Brute Force Approach]
+LCS: CGTA
+Length: 4
+Time Taken: 0.3707 ms
+Comparisons: 8152
+-------------------------------------------------
+Comparing S3 and S4
+[Dynamic Programming Approach]
+LCS: TTGCTT
+Length: 6
+Time Taken: 0.0248 ms
+Comparisons: 124
+[Brute Force Approach]
+LCS: TTGCTT
+Length: 6
+Time Taken: 0.3469 ms
+Comparisons: 19646
+-------------------------------------------------
+Comparing S3 and S5
+[Dynamic Programming Approach]
+LCS: ATTTTT
+Length: 6
+Time Taken: 0.0342 ms
+Comparisons: 121
+[Brute Force Approach]
+LCS: ATTTTT
+Length: 6
+Time Taken: 0.4083 ms
+Comparisons: 20248
+-------------------------------------------------
+Comparing S3 and S6
+[Dynamic Programming Approach]
+LCS: TTTTT
+Length: 5
+Time Taken: 0.0288 ms
+Comparisons: 125
+[Brute Force Approach]
+LCS: TTTTT
+Length: 5
+Time Taken: 0.2964 ms
+Comparisons: 20240
+-------------------------------------------------
+Comparing S3 and S7
+[Dynamic Programming Approach]
+LCS: GC
+Length: 2
+Time Taken: 0.0143 ms
+Comparisons: 30
+[Brute Force Approach]
+LCS: GC
+Length: 2
+Time Taken: 0.3522 ms
+Comparisons: 4091
+-------------------------------------------------
+Comparing S3 and S8
+[Dynamic Programming Approach]
+LCS: ATGC
+Length: 4
+Time Taken: 0.0211 ms
+Comparisons: 67
+[Brute Force Approach]
+LCS: ATGC
+Length: 4
+Time Taken: 0.4575 ms
+Comparisons: 10100
+-------------------------------------------------
+Comparing S3 and S9
+[Dynamic Programming Approach]
+LCS: CG
+Length: 2
+Time Taken: 0.0277 ms
+Comparisons: 53
+[Brute Force Approach]
+LCS: TA
+Length: 2
+Time Taken: 0.2525 ms
+Comparisons: 8164
+-------------------------------------------------
+Comparing S4 and S5
+[Dynamic Programming Approach]
+LCS: TTTT
+Length: 4
+Time Taken: 0.0239 ms
+Comparisons: 115
+[Brute Force Approach]
+LCS: TTTT
+Length: 4
+Time Taken: 0.835 ms
+Comparisons: 10129
+-------------------------------------------------
+Comparing S4 and S6
+[Dynamic Programming Approach]
+LCS: TTTT
+Length: 4
+Time Taken: 0.028 ms
+Comparisons: 115
+[Brute Force Approach]
+LCS: TTTT
+Length: 4
+Time Taken: 0.3945 ms
+Comparisons: 10112
+-------------------------------------------------
+Comparing S4 and S7
+[Dynamic Programming Approach]
+LCS: GC
+Length: 2
+Time Taken: 0.0122 ms
+Comparisons: 27
+[Brute Force Approach]
+LCS: GC
+Length: 2
+Time Taken: 0.3431 ms
+Comparisons: 2045
+-------------------------------------------------
+Comparing S4 and S8
+[Dynamic Programming Approach]
+LCS: TGC
+Length: 3
+Time Taken: 0.018 ms
+Comparisons: 60
+[Brute Force Approach]
+LCS: TGC
+Length: 3
+Time Taken: 0.2403 ms
+Comparisons: 5078
+-------------------------------------------------
+Comparing S4 and S9
+[Dynamic Programming Approach]
+LCS: CGTA
+Length: 4
+Time Taken: 0.0171 ms
+Comparisons: 50
+[Brute Force Approach]
+LCS: CGTA
+Length: 4
+Time Taken: 0.1438 ms
+Comparisons: 4068
+-------------------------------------------------
+Comparing S5 and S6
+[Dynamic Programming Approach]
+LCS: TTTTT
+Length: 5
+Time Taken: 0.0212 ms
+Comparisons: 110
+[Brute Force Approach]
+LCS: TTTTT
+Length: 5
+Time Taken: 0.1777 ms
+Comparisons: 10000
+-------------------------------------------------
+Comparing S5 and S7
+[Dynamic Programming Approach]
+LCS: 
+Length: 0
+Time Taken: 0.0068 ms
+Comparisons: 22
+[Brute Force Approach]
+LCS: 
+Length: 0
+Time Taken: 0.1742 ms
+Comparisons: 2046
+-------------------------------------------------
+Comparing S5 and S8
+[Dynamic Programming Approach]
+LCS: AT
+Length: 2
+Time Taken: 0.0219 ms
+Comparisons: 59
+[Brute Force Approach]
+LCS: AT
+Length: 2
+Time Taken: 0.1635 ms
+Comparisons: 5005
+-------------------------------------------------
+Comparing S5 and S9
+[Dynamic Programming Approach]
+LCS: T
+Length: 1
+Time Taken: 0.0261 ms
+Comparisons: 44
+[Brute Force Approach]
+LCS: A
+Length: 1
+Time Taken: 0.2359 ms
+Comparisons: 4087
+-------------------------------------------------
+Comparing S6 and S7
+[Dynamic Programming Approach]
+LCS: 
+Length: 0
+Time Taken: 0.0083 ms
+Comparisons: 22
+[Brute Force Approach]
+LCS: 
+Length: 0
+Time Taken: 0.2433 ms
+Comparisons: 2046
+-------------------------------------------------
+Comparing S6 and S8
+[Dynamic Programming Approach]
+LCS: T
+Length: 1
+Time Taken: 0.045 ms
+Comparisons: 55
+[Brute Force Approach]
+LCS: T
+Length: 1
+Time Taken: 0.1311 ms
+Comparisons: 5085
+-------------------------------------------------
+Comparing S6 and S9
+[Dynamic Programming Approach]
+LCS: T
+Length: 1
+Time Taken: 0.0151 ms
+Comparisons: 44
+[Brute Force Approach]
+LCS: T
+Length: 1
+Time Taken: 0.1302 ms
+Comparisons: 4082
+-------------------------------------------------
+Comparing S7 and S8
+[Dynamic Programming Approach]
+LCS: GC
+Length: 2
+Time Taken: 0.0129 ms
+Comparisons: 13
+[Brute Force Approach]
+LCS: GC
+Length: 2
+Time Taken: 0.0058 ms
+Comparisons: 11
+-------------------------------------------------
+Comparing S7 and S9
+[Dynamic Programming Approach]
+LCS: C
+Length: 1
+Time Taken: 0.009 ms
+Comparisons: 12
+[Brute Force Approach]
+LCS: G
+Length: 1
+Time Taken: 0.0638 ms
+Comparisons: 7
+-------------------------------------------------
+Comparing S8 and S9
+[Dynamic Programming Approach]
+LCS: C
+Length: 1
+Time Taken: 0.0083 ms
+Comparisons: 24
+[Brute Force Approach]
+LCS: A
+Length: 1
+Time Taken: 0.1022 ms
+Comparisons: 115
+-------------------------------------------------

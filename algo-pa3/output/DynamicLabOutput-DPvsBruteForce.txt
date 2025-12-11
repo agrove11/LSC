@@ -1,0 +1,49 @@
+-------------------------------------------------
+Comparing S1 and S2
+[Dynamic Programming Approach]
+LCS: GTCGTCGGAAGCCGGCCGAA
+Length: 20
+Time Taken: 0.8613 ms
+Comparisons: 845
+[Brute Force Approach Skipped — Input too large]
+-------------------------------------------------
+Comparing S1 and S3
+[Dynamic Programming Approach]
+LCS: ATGCTGCGCGGAGCGGCCG
+Length: 19
+Time Taken: 0.4865 ms
+Comparisons: 1210
+[Brute Force Approach Skipped — Input too large]
+-------------------------------------------------
+Comparing S1 and S4
+[Dynamic Programming Approach]
+LCS: CTTGCAAGGCA
+Length: 11
+Time Taken: 0.1887 ms
+Comparisons: 496
+[Brute Force Approach Skipped — Input too large]
+-------------------------------------------------
+Comparing S2 and S3
+[Dynamic Programming Approach]
+LCS: TGTTGATGCCGTGCTTGTAA
+Length: 20
+Time Taken: 0.2412 ms
+Comparisons: 1167
+[Brute Force Approach Skipped — Input too large]
+-------------------------------------------------
+Comparing S2 and S4
+[Dynamic Programming Approach]
+LCS: CTTGAATGTGCA
+Length: 12
+Time Taken: 0.0663 ms
+Comparisons: 478
+[Brute Force Approach Skipped — Input too large]
+-------------------------------------------------
+Comparing S3 and S4
+[Dynamic Programming Approach]
+LCS: CTTGCTTAAATTG
+Length: 13
+Time Taken: 0.0897 ms
+Comparisons: 679
+[Brute Force Approach Skipped — Input too large]
+-------------------------------------------------
